@@ -1,0 +1,5 @@
+{
+  "license": "GPL-3.0-or-later",
+  "tags": ["translation", "spanish", "language", "text"],
+  "changes": "Primera versión pública: 396 diálogos en español (basados en DSkywalk/trazel), 385 claves de menús de Triforge (más 11 táctiles en Android), leyendas de los 16 créditos finales, signos ¡/¿ rotados 180° y corrección de 'é' en la ROM europea (en/eu)."
+}

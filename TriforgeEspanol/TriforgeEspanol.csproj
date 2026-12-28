@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Mod de traduccion al espanol para Triforge (The Legend of Zelda: A Link to the Past).
+    Basado en los dialogos y creditos finales de Trazel (D_Skywalk, GPLv3).
+
+    Requisitos: .NET 9 SDK y Triforge instalado (con una ROM ya anadida una vez).
+    Compilar:   dotnet build -p:TriforgeGame="C:\ruta\a\Triforge"
+    Probar:     dotnet run (o F5 en Visual Studio)
+    Empaquetar: dotnet publish -p:PublishProfile=Triforge
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Content\**\*;Data\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Import Project="Triforge.Mod.targets" />
+  <Import Project="Triforge.Shaders.targets" />
+</Project>

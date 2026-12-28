@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Triforge": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\gabri\\Downloads\\trazel-master\\trazel-master\\TriforgeEspanol\\.triforge\\Game\\Triforge.exe",
+      "commandLineArgs": "--debug --panel --mods \"C:\\Users\\gabri\\Downloads\\trazel-master\\trazel-master\\TriforgeEspanol\\.triforge\\Mods\" --build \"C:\\Users\\gabri\\Downloads\\trazel-master\\trazel-master\\TriforgeEspanol\\TriforgeEspanol.csproj\" --build-config Release",
+      "workingDirectory": "C:\\Users\\gabri\\Downloads\\trazel-master\\trazel-master\\TriforgeEspanol\\.triforge\\Game"
+    }
+  }
+}

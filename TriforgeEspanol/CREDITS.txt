@@ -1,0 +1,15 @@
+TriforgeEspanol - Créditos y licencia
+======================================
+
+Autor del mod para Triforge:
+- Gabriel160805 (https://github.com/Gabriel160805)
+
+Trabajo base de traducción al español:
+- Repositorio: https://github.com/DSkywalk/trazel
+- Autor original de trazel: DSkywalk (http://david.dantoine.org)
+- Licencia de trazel: GPLv3 (ver archivo LICENSE en la raíz del repositorio)
+
+Archivos tomados como base:
+- scripts/zelda_s_bank1.txt
+- scripts/zelda_s_bank2.txt
+- ending/script_spa.txt

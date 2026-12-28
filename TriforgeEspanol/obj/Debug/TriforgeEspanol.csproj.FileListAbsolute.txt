@@ -1,0 +1,13 @@
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\Data\spanish.json
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\TriforgeEspanol.dll
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\TriforgeEspanol.pdb
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.csproj.AssemblyReference.cache
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.AssemblyInfoInputs.cache
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.AssemblyInfo.cs
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.csproj.CoreCompileInputs.cache
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.dll
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\refint\TriforgeEspanol.dll
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\TriforgeEspanol.pdb
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Debug\ref\TriforgeEspanol.dll
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\Data\menus_es.json
