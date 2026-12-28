@@ -12,3 +12,4 @@ C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Release
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\obj\Release\ref\TriforgeEspanol.dll
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\Data\menus_es.json
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\package\icon.png
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Mods\TriforgeEspanol\CREDITS.txt

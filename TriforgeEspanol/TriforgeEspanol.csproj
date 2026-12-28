@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <None Include="Content\**\*;Data\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="CREDITS.txt" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <Import Project="Triforge.Mod.targets" />

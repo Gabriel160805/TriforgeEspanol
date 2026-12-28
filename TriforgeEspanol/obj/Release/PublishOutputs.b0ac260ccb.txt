@@ -1,5 +1,6 @@
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\Data\menus_es.json
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\Data\spanish.json
+C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\CREDITS.txt
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\package\icon.png
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\TriforgeEspanol.dll
 C:\Users\gabri\Downloads\trazel-master\trazel-master\TriforgeEspanol\.triforge\Publish\TriforgeEspanol\TriforgeEspanol.pdb

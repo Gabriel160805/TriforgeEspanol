@@ -17,7 +17,7 @@ public sealed class TriforgeEspanolMod : Mod
     public override Version Version => new(1, 0, 3);
     public override string Author => "Gabriel160805";
     public override string Description => "Traducción al español de diálogos y créditos finales, basada en el trabajo de DSkywalk (github.com/DSkywalk/trazel).";
-    public override string Website => "https://github.com/Gabriel160805";
+    public override string Website => "https://github.com/Gabriel160805/TriforgeEspanol";
 
     private enum AccentMark { Acute, Grave, Circumflex, Diaeresis, Cedilla }
 
